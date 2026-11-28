@@ -1,7 +1,7 @@
 ---
 title: "Pulled in deep, came out standing | Surf Clips TV"
 date: 2026-11-28T14:00:25Z
-draft: false
+draft: true
 description: "A deep one, then a clean stand-up exit. See more in our weekly Top 10. Footage: Ericeira Raw Surf, 100% OFF BARRELS (Black Friday Special \"Sale\")..."
 video_id: "W8Xkz3YkbzM"
 thumbnail: "https://i.ytimg.com/vi/W8Xkz3YkbzM/maxresdefault.jpg"
@@ -9,8 +9,8 @@ tags: ["wave pool", "how to surf", "teahupoo", "biggest wave ever surfed", "sea 
 type: "clips"
 clip_type: "short"
 duration: 14
-visibility: "public"
-views: 41
+visibility: "private"
+views: 222
 ---
 
 <div class="video-embed">
