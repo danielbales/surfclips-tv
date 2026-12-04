@@ -58,9 +58,10 @@ jobs:
         env:
           SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
 
-      - name: Deploy to Cloudflare Pages
+      - name: Deploy to Cloudflare Workers (static assets)
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy public --project-name surfing-tv --branch main
+          wranglerVersion: "4"
+          command: deploy --name calm-shadow-9aee --assets ./public --compatibility-date 2026-12-04
