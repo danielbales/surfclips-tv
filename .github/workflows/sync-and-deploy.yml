@@ -54,11 +54,13 @@ jobs:
           extended: true
 
       - name: Build
-        run: hugo --minify
+        run: hugo --minify --baseURL "${SITE_BASE_URL:-https://surfing-tv.com}"
+        env:
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy public --project-name surfclips-tv
+          command: pages deploy public --project-name surfing-tv

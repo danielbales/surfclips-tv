@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-YouTube mirror for surfclips.tv
+YouTube mirror for surfing-tv.com
 
-Pulls all uploads from Surf Clips TV and generates a Hugo page per video:
+Pulls all uploads from Surfing TV and generates a Hugo page per video:
 title, embed, thumbnail, and description. Skips videos that already have pages.
 
 Uses the YouTube Data API with existing WorldwideWaves OAuth credentials.
@@ -179,7 +179,7 @@ def clean_description(description, clip_type):
         r"^And support the channel by subscribing!?\s*$",
         r"^[╔║╠╚╗╣╝═╦╩╬─│┌┐└┘├┤┬┴┼].*$",
         r"^SUBSCRIBE\s+FOR\s+VIDEOS.*$",
-        r"^Thank you for supporting Surf Clips TV.*$",
+        r"^Thank you for supporting (Surf Clips|Surfing) TV.*$",
         r"^Love the ocean\?.*surfrider\.org.*$",
         r"^Music:\s*.*$",
         r"^#\w+",
@@ -279,7 +279,7 @@ def generate_page(video):
     meta_desc = re.sub(r"<[^>]+>", "", clean_desc).strip()
     meta_desc = re.sub(r"\s+", " ", meta_desc)
     if not meta_desc:
-        meta_desc = f"Watch {title} on Surf Clips TV."
+        meta_desc = f"Watch {title} on Surfing TV."
     if len(meta_desc) > 155:
         meta_desc = meta_desc[:152].rsplit(" ", 1)[0] + "..."
 

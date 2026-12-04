@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ if .IsHome }}Surf Clips TV | Best Surf Videos, Weekly Top 10s &amp; Shorts{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
+  <title>{{ if .IsHome }}Surfing TV | Best Surf Videos, Weekly Top 10s &amp; Shorts{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="{{ "index.xml" | absURL }}">
@@ -38,8 +38,8 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="logo">
-        <img src="{{ "images/sctv-logo.jpg" | absURL }}" alt="Surf Clips TV" class="logo-icon" width="36" height="36">
-        <span class="logo-text">Surf Clips TV</span>
+        <img src="{{ "images/sctv-logo.jpg" | absURL }}" alt="Surfing TV" class="logo-icon" width="36" height="36">
+        <span class="logo-text">Surfing TV</span>
       </a>
       <nav class="site-nav">
         <a href="{{ .Site.Params.youtube_channel }}" target="_blank" rel="noopener" class="nav-yt">YouTube</a>
@@ -64,7 +64,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <span class="footer-logo">Surf Clips TV</span>
+        <span class="footer-logo">Surfing TV</span>
         <p class="footer-tagline">{{ .Site.Params.tagline }}</p>
       </div>
       <form class="footer-email-form email-form" id="footer-email-form">
@@ -78,7 +78,7 @@
         <a href="{{ "shop/" | absURL }}">Merch</a>
         <a href="{{ "index.xml" | absURL }}">RSS</a>
       </div>
-      <p class="footer-copy">&copy; {{ now.Year }} Surf Clips TV</p>
+      <p class="footer-copy">&copy; {{ now.Year }} Surfing TV</p>
     </div>
   </footer>
 
