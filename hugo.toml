@@ -1,12 +1,13 @@
-baseURL = "https://surfclips.tv"
+baseURL = "https://surfing-tv.com"  # placeholder; CI overrides with --baseURL (SITE_BASE_URL)
 languageCode = "en-US"
-title = "Surf Clips TV"
+title = "Surfing TV"
 theme = "surfclips"
+enableRobotsTXT = true
 
 [params]
   description = "The best surf clips from around the world. Weekly Top 10 countdowns, Shorts, and full edits."
   tagline = "The best surf clips from around the world"
-  youtube_channel = "https://www.youtube.com/@SurfClipsTV"
+  youtube_channel = "https://www.youtube.com/@Surfing_TV"
   merch_url = "https://surf-clips-tv-shop.fourthwall.com/"
   instagram = "https://www.instagram.com/surfclipstv/"
   tiktok = "https://www.tiktok.com/@surfclipstv"

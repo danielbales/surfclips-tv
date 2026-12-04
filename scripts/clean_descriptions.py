@@ -20,7 +20,7 @@ BOILERPLATE_PATTERNS = [
     r"^And support the channel by subscribing!?\s*$",
     r"^[╔║╠╚╗╣╝═╦╩╬─│┌┐└┘├┤┬┴┼].*$",
     r"^SUBSCRIBE\s+FOR\s+VIDEOS.*$",
-    r"^Thank you for supporting Surf Clips TV.*$",
+    r"^Thank you for supporting (Surf Clips|Surfing) TV.*$",
     r"^Love the ocean\?.*surfrider\.org.*$",
     r"^Music:\s*.*$",
     r"^#\w+",  # hashtags

@@ -23,7 +23,7 @@ def extract_description(body, title):
             return text[:152].rsplit(" ", 1)[0] + "..."
         return text
 
-    return f"Watch {title} on Surf Clips TV."
+    return f"Watch {title} on Surfing TV."
 
 
 def escape_yaml(text):
