@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "clip"
 duration: 487
 visibility: "public"
-views: 116
+views: 198
 ---
 
 <div class="video-embed">
@@ -35,3 +35,4 @@ Chapters
 Guest: Dr. Josh Willis, oceanographer, NASA Jet Propulsion Laboratory
 Footage: NASA/JPL-Caltech, NASA SVS, NASA Goddard, NOAA, Red Bull Surfing, Tucker Wooding, James Rymer, Off Da Lip, StudioTM, Ventura County Fire / KTLA 5.
 Follow Surfing TV for the next interview.
+https://surfclips.tv

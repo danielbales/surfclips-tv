@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 36
 visibility: "public"
-views: 1083
+views: 1149
 ---
 
 <div class="video-embed">
@@ -23,3 +23,4 @@ Follow Surfing TV:
 YouTube: https://www.youtube.com/@surfclipstv
 Instagram: https://www.instagram.com/surfclips.tv/
 TikTok: https://www.tiktok.com/@surfclipstv
+https://surfclips.tv

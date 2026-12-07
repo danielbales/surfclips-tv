@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 13
 visibility: "public"
-views: 1025
+views: 1043
 ---
 
 <div class="video-embed">
@@ -18,3 +18,4 @@ views: 1025
 </div>
 
 Shark scientist Dr. Chris Lowe of the CSULB Shark Lab on the one thing to do the second you see a shark while surfing. Full Between Sets interview coming soon on Surfing TV. #shark #surfing #surf #sharks
+https://surfclips.tv

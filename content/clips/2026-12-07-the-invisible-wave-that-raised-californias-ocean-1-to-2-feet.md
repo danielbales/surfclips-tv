@@ -1,7 +1,7 @@
 ---
 title: "The Invisible \"Wave\" That Raised California's Ocean 1 to 2 Feet"
-date: 2026-12-07T00:12:46Z
-draft: true
+date: 2026-12-07T17:00:33Z
+draft: false
 description: "Everyone is talking about Kelvin waves this El Niño, but they are nothing like the waves you surf. NASA JPL oceanographer Dr. Josh Willis explains what..."
 video_id: "hz3FS890zp4"
 thumbnail: "https://i.ytimg.com/vi/hz3FS890zp4/maxresdefault.jpg"
@@ -9,8 +9,8 @@ tags: ["Kelvin wave", "what is a Kelvin wave", "El Nino", "El Nino 2026", "sea l
 type: "clips"
 clip_type: "clip"
 duration: 166
-visibility: "private"
-views: 0
+visibility: "public"
+views: 8
 ---
 
 <div class="video-embed">
@@ -29,3 +29,4 @@ Chapters
 Guest: Dr. Josh Willis, oceanographer, NASA Jet Propulsion Laboratory
 Footage: NASA/JPL-Caltech, NASA SVS, NASA Goddard, NOAA, Red Bull Surfing, Tucker Wooding, DroneGuy650, James Rymer, Geometria Liquida, Off Da Lip, StudioTM, Kevin Mendez, Ventura County Fire / KTLA 5, FOX 11 Los Angeles.
 Follow Surfing TV for the next interview.
+https://surfclips.tv
