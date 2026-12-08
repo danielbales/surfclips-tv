@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 43
 visibility: "public"
-views: 1213
+views: 1414
 ---
 
 <div class="video-embed">
@@ -20,4 +20,4 @@ views: 1213
 Dr. Josh Willis, a NASA oceanographer and climate scientist, explains what El Niño really is: not weather in the sky, but heat moving inside the Pacific, from west to east, rearranging the climate as it goes.
 Watch the full Between Sets interview: https://youtu.be/R8IlzqHVVQI
 Follow and subscribe to Surfing TV so you do not miss the next Between Sets.
-https://surfclips.tv
+https://surfing-tv.com

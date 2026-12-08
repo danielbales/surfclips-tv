@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 21
 visibility: "public"
-views: 294
+views: 803
 ---
 
 <div class="video-embed">
@@ -20,4 +20,4 @@ views: 294
 How long will this El Niño last? Dr. Josh Willis, a NASA oceanographer and climate scientist, is confident it will not be gone before March: these events take months to build and months to dissipate.
 Watch the full Between Sets interview: https://youtu.be/R8IlzqHVVQI
 Follow and subscribe to Surfing TV so you do not miss the next Between Sets.
-https://surfclips.tv
+https://surfing-tv.com
