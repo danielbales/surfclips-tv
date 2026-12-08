@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 43
 visibility: "public"
-views: 1414
+views: 1454
 ---
 
 <div class="video-embed">
@@ -21,3 +21,4 @@ Dr. Josh Willis, a NASA oceanographer and climate scientist, explains what El Ni
 Watch the full Between Sets interview: https://youtu.be/R8IlzqHVVQI
 Follow and subscribe to Surfing TV so you do not miss the next Between Sets.
 https://surfing-tv.com
+https://surfclips.tv

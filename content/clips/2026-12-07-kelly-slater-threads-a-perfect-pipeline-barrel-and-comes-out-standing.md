@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 10
 visibility: "public"
-views: 2269
+views: 2958
 ---
 
 <div class="video-embed">
@@ -20,3 +20,4 @@ views: 2269
 Kelly Slater pulls into a deep Pipeline barrel in Hawaii and comes out standing on the other side.
 Full story on the channel.
 Footage: Josh Pomer Surfing (https://www.youtube.com/watch?v=UB1V-fcUV1M)
+https://surfclips.tv

@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 14
 visibility: "public"
-views: 345
+views: 687
 ---
 
 <div class="video-embed">
@@ -20,3 +20,4 @@ views: 345
 In an El Niño year, Dr. Josh Willis, a NASA oceanographer and climate scientist, says swell tends to come from the west, sometimes even slightly southwest, and it changes the angle of the waves that reach shore.
 Watch the full Between Sets interview: https://youtu.be/R8IlzqHVVQI
 Follow and subscribe to Surfing TV so you do not miss the next Between Sets.
+https://surfclips.tv
