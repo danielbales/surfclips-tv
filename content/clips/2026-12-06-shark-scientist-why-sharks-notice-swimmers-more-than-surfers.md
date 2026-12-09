@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 36
 visibility: "public"
-views: 1201
+views: 1224
 ---
 
 <div class="video-embed">
@@ -20,7 +20,7 @@ views: 1201
 Shark scientist Dr. Chris Lowe of the CSULB Shark Lab on why the flutter sound of a swimmer gets a white shark's attention more than a surfer or a kayaker.
 From our Between Sets interview. The full conversation drops soon on Surfing TV.
 Follow Surfing TV:
-YouTube: https://www.youtube.com/@surfclipstv
+YouTube: https://www.youtube.com/@Surfing_TV
 Instagram: https://www.instagram.com/surfclips.tv/
 TikTok: https://www.tiktok.com/@surfclipstv
 https://surfclips.tv
