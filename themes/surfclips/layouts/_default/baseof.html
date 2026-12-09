@@ -3,13 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ if .IsHome }}Surfing TV | Best Surf Videos, Weekly Top 10s &amp; Shorts{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
+  {{ $shownTitle := .Title }}
+  {{ if eq .Type "clips" }}{{ $shownTitle = partial "display-title.html" .Title }}{{ end }}
+  <title>{{ if .IsHome }}Surfing TV | Best Surf Videos, Weekly Top 10s &amp; Shorts{{ else }}{{ $shownTitle }} - {{ .Site.Title }}{{ end }}</title>
   <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="{{ "index.xml" | absURL }}">
 
   {{/* OG / Social sharing */}}
-  <meta property="og:title" content="{{ if not .IsHome }}{{ .Title }}{{ else }}{{ .Site.Title }}{{ end }}">
+  <meta property="og:title" content="{{ if not .IsHome }}{{ $shownTitle }}{{ else }}{{ .Site.Title }}{{ end }}">
   <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
@@ -17,7 +19,7 @@
   <meta property="og:site_name" content="{{ .Site.Title }}">
   {{ if .IsPage }}<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ end }}
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ if not .IsHome }}{{ .Title }}{{ else }}{{ .Site.Title }}{{ end }}">
+  <meta name="twitter:title" content="{{ if not .IsHome }}{{ $shownTitle }}{{ else }}{{ .Site.Title }}{{ end }}">
   <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
   <meta name="twitter:image" content="{{ with .Params.thumbnail }}{{ . }}{{ else }}{{ "images/sctv-logo.jpg" | absURL }}{{ end }}">
 

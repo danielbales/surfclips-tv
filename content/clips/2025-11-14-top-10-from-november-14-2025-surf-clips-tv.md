@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from November 14, 2025 – Surf Clips TV"
+title: "TOP 10 from November 14, 2025 – Surfing TV"
 date: 2025-11-14T16:43:48Z
-description: "Watch TOP 10 from November 14, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from November 14, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "sb-rt62wB4o"
 thumbnail: "https://i.ytimg.com/vi/sb-rt62wB4o/sddefault.jpg"
@@ -18,5 +18,5 @@ surfers:
   - "Ericeira Raw Surf"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/sb-rt62wB4o" title="TOP 10 from November 14, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/sb-rt62wB4o" title="TOP 10 from November 14, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

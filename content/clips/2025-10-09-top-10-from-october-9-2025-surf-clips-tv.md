@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from October 9, 2025 – Surf Clips TV"
+title: "TOP 10 from October 9, 2025 – Surfing TV"
 date: 2025-10-09T04:16:00Z
-description: "Watch TOP 10 from October 9, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from October 9, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "OqUdUfHAymk"
 thumbnail: "https://i.ytimg.com/vi/OqUdUfHAymk/sddefault.jpg"
@@ -18,5 +18,5 @@ surfers:
   - "Surfers of Bali"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/OqUdUfHAymk" title="TOP 10 from October 9, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/OqUdUfHAymk" title="TOP 10 from October 9, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

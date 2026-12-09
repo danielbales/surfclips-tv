@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from November 6, 2025 – Surf Clips TV"
+title: "TOP 10 from November 6, 2025 – Surfing TV"
 date: 2025-11-06T18:32:48Z
-description: "Watch TOP 10 from November 6, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from November 6, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "ZTAXldTKLwQ"
 thumbnail: "https://i.ytimg.com/vi/ZTAXldTKLwQ/sddefault.jpg"
@@ -19,5 +19,5 @@ surfers:
   - "Finn McGill"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/ZTAXldTKLwQ" title="TOP 10 from November 6, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/ZTAXldTKLwQ" title="TOP 10 from November 6, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

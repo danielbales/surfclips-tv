@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from January 23, 2026 – Surf Clips TV"
+title: "TOP 10 from January 23, 2026 – Surfing TV"
 date: 2026-01-23T13:43:03Z
 description: "Surfing from Africa, Indonesia, Hawaii & more."
 draft: false
@@ -20,7 +20,7 @@ surfers:
   - "Chapter 11"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/zq4nBzgGCIg" title="TOP 10 from January 23, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/zq4nBzgGCIg" title="TOP 10 from January 23, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Africa, Indonesia, Hawaii & more.

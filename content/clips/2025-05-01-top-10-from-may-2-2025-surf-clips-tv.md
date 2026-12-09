@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from May 2, 2025 – Surf Clips TV"
+title: "TOP 10 from May 2, 2025 – Surfing TV"
 date: 2025-05-01T18:23:15Z
-description: "Watch TOP 10 from May 2, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from May 2, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "uVc-2J2EbTU"
 thumbnail: "https://i.ytimg.com/vi/uVc-2J2EbTU/maxresdefault.jpg"
@@ -16,5 +16,5 @@ surfers:
   - "& Waida Bros"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/uVc-2J2EbTU" title="TOP 10 from May 2, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/uVc-2J2EbTU" title="TOP 10 from May 2, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

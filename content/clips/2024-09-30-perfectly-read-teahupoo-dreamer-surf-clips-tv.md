@@ -1,5 +1,5 @@
 ---
-title: "Perfectly read Teahupo'o dreamer – Surf Clips TV"
+title: "Perfectly read Teahupo'o dreamer – Surfing TV"
 date: 2024-09-30T20:23:37Z
 description: "Surf Store Merch: https://surf-cam-rewind.creator-spring.com/ Thank you for supporting Surf Cam Rewind so we can continue to provide you with free..."
 draft: false
@@ -11,7 +11,7 @@ clip_type: "clip"
 duration: 8
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/5cnhkItmHoQ" title="Perfectly read Teahupo'o dreamer – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/5cnhkItmHoQ" title="Perfectly read Teahupo'o dreamer – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surf Store Merch: 

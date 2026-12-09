@@ -116,6 +116,11 @@ def slugify(text):
     return text[:80].strip("-")
 
 
+def rebrand_display_title(title):
+    """Channel name shown on the site. Slugs stay based on the YouTube title."""
+    return title.replace("Surf Clips TV", "Surfing TV")
+
+
 def escape_yaml(text):
     """Escape text for YAML double-quoted strings."""
     return text.replace("\\", "\\\\").replace('"', '\\"')
@@ -241,6 +246,7 @@ def generate_page(video):
     snippet = video["snippet"]
     video_id = video["id"]
     title = snippet["title"]
+    shown_title = rebrand_display_title(title)
     description = snippet.get("description", "")
     published = snippet["publishedAt"]  # ISO 8601
     tags = snippet.get("tags", [])
@@ -279,7 +285,7 @@ def generate_page(video):
     meta_desc = re.sub(r"<[^>]+>", "", clean_desc).strip()
     meta_desc = re.sub(r"\s+", " ", meta_desc)
     if not meta_desc:
-        meta_desc = f"Watch {title} on Surfing TV."
+        meta_desc = f"Watch {shown_title} on Surfing TV."
     if len(meta_desc) > 155:
         meta_desc = meta_desc[:152].rsplit(" ", 1)[0] + "..."
 
@@ -289,7 +295,7 @@ def generate_page(video):
         surfer_yaml = "surfers:\n" + "".join(f'  - "{s}"\n' for s in surfers)
 
     content = f"""---
-title: "{escape_yaml(title)}"
+title: "{escape_yaml(shown_title)}"
 date: {published}
 draft: {"true" if visibility != "public" else "false"}
 description: "{escape_yaml(meta_desc)}"
@@ -304,7 +310,7 @@ views: {view_count}
 {surfer_yaml}---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/{video_id}" title="{html.escape(title, quote=True)}" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/{video_id}" title="{html.escape(shown_title, quote=True)}" allowfullscreen loading="lazy"></iframe>
 </div>
 {clean_desc}"""
 

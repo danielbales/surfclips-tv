@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from February 22, 2026 – Surf Clips TV"
+title: "TOP 10 from February 22, 2026 – Surfing TV"
 date: 2026-02-22T21:55:52Z
 description: "Surfing from Hawaii, Africa, Central America & more."
 draft: false
@@ -19,7 +19,7 @@ surfers:
   - "Jai Earnshaw"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/CU7cPPCu3Vc" title="TOP 10 from February 22, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/CU7cPPCu3Vc" title="TOP 10 from February 22, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Hawaii, Africa, Central America & more.

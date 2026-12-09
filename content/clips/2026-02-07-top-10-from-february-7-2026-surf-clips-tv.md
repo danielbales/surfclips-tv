@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from February 7, 2026 – Surf Clips TV"
+title: "TOP 10 from February 7, 2026 – Surfing TV"
 date: 2026-02-07T21:37:46Z
 description: "Surfing from Indonesia, Africa, Hawaii & more."
 draft: false
@@ -23,7 +23,7 @@ surfers:
   - "Mason Ho"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/W5RhOvWjEsw" title="TOP 10 from February 7, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/W5RhOvWjEsw" title="TOP 10 from February 7, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Indonesia, Africa, Hawaii & more.

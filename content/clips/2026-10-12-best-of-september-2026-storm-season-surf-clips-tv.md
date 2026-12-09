@@ -1,5 +1,5 @@
 ---
-title: "Best of September 2026: Storm Season – Surf Clips TV"
+title: "Best of September 2026: Storm Season – Surfing TV"
 date: 2026-10-12T20:12:44Z
 draft: false
 description: "Hurricane Marie 2.0 at Newport Point and the Wedge, Typhoon 25 in Japan, and Southern Hemisphere groundswell from Bali to the Mentawais and Fiji. The..."
@@ -14,7 +14,7 @@ views: 1907
 ---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/KI7wZ5Jt2HA" title="Best of September 2026: Storm Season – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/KI7wZ5Jt2HA" title="Best of September 2026: Storm Season – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Hurricane Marie 2.0 at Newport Point and the Wedge, Typhoon 25 in Japan, and Southern Hemisphere groundswell from Bali to the Mentawais and Fiji. The best surfing of September 2026.

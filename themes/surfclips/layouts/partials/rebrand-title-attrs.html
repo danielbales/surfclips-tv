@@ -1,0 +1,5 @@
+{{- /*
+  Same swap, only inside title attributes (the embed title copied from YouTube).
+  Body copy that mentions the old name is left unchanged.
+*/ -}}
+{{- return replaceRE `(\btitle=")([^"]*?)Surf Clips TV` `${1}${2}Surfing TV` . -}}

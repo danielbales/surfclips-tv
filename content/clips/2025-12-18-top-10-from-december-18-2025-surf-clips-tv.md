@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from December 18, 2025 – Surf Clips TV"
+title: "TOP 10 from December 18, 2025 – Surfing TV"
 date: 2025-12-18T13:49:38Z
 description: "Surfing from California, Hawaii, South America & more."
 draft: false
@@ -19,7 +19,7 @@ surfers:
   - "Fluid Surfing"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/viM8RNZvG4o" title="TOP 10 from December 18, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/viM8RNZvG4o" title="TOP 10 from December 18, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from California, Hawaii, South America & more.

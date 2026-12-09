@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from June 14, 2025 – Surf Clips TV"
+title: "TOP 10 from June 14, 2025 – Surfing TV"
 date: 2025-06-14T21:55:54Z
-description: "Watch TOP 10 from June 14, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from June 14, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "2GF5LX4XiY4"
 thumbnail: "https://i.ytimg.com/vi/2GF5LX4XiY4/sddefault.jpg"
@@ -21,5 +21,5 @@ surfers:
   - "Kyon Yang"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/2GF5LX4XiY4" title="TOP 10 from June 14, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/2GF5LX4XiY4" title="TOP 10 from June 14, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

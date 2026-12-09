@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from October 24, 2025 – Surf Clips TV"
+title: "TOP 10 from October 24, 2025 – Surfing TV"
 date: 2025-10-24T13:45:00Z
-description: "Watch TOP 10 from October 24, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from October 24, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "-byF-IFssBE"
 thumbnail: "https://i.ytimg.com/vi/-byF-IFssBE/sddefault.jpg"
@@ -21,5 +21,5 @@ surfers:
   - "SURF FRANCE HOSSEGOR"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/-byF-IFssBE" title="TOP 10 from October 24, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/-byF-IFssBE" title="TOP 10 from October 24, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

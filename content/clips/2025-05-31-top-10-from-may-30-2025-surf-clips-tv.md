@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from May 30, 2025 – Surf Clips TV"
+title: "TOP 10 from May 30, 2025 – Surfing TV"
 date: 2025-05-31T03:35:16Z
-description: "Watch TOP 10 from May 30, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from May 30, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "_2ojtL8STzQ"
 thumbnail: "https://i.ytimg.com/vi/_2ojtL8STzQ/maxresdefault.jpg"
@@ -19,5 +19,5 @@ surfers:
   - "Oahu Surf Films"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/_2ojtL8STzQ" title="TOP 10 from May 30, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/_2ojtL8STzQ" title="TOP 10 from May 30, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

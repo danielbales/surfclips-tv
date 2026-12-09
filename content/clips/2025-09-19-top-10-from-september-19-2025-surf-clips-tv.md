@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from September 19, 2025 – Surf Clips TV"
+title: "TOP 10 from September 19, 2025 – Surfing TV"
 date: 2025-09-19T19:54:56Z
-description: "Watch TOP 10 from September 19, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from September 19, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "iujGaZri2s0"
 thumbnail: "https://i.ytimg.com/vi/iujGaZri2s0/sddefault.jpg"
@@ -19,5 +19,5 @@ surfers:
   - "Surf Raw Files"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/iujGaZri2s0" title="TOP 10 from September 19, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/iujGaZri2s0" title="TOP 10 from September 19, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from August 14, 2025 – Surf Clips TV"
+title: "TOP 10 from August 14, 2025 – Surfing TV"
 date: 2025-08-14T15:33:50Z
-description: "Watch TOP 10 from August 14, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from August 14, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "BUHGX0bVY7U"
 thumbnail: "https://i.ytimg.com/vi/BUHGX0bVY7U/sddefault.jpg"
@@ -20,5 +20,5 @@ surfers:
   - "William Aliotti"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/BUHGX0bVY7U" title="TOP 10 from August 14, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/BUHGX0bVY7U" title="TOP 10 from August 14, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

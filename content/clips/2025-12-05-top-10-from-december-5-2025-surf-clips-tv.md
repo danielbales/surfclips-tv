@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from December 5, 2025 – Surf Clips TV"
+title: "TOP 10 from December 5, 2025 – Surfing TV"
 date: 2025-12-05T21:03:40Z
 description: "Surfing from Hawaii, California, Africa & more."
 draft: false
@@ -19,7 +19,7 @@ surfers:
   - "Brett Barley"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/ZW9lzB1N4dM" title="TOP 10 from December 5, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/ZW9lzB1N4dM" title="TOP 10 from December 5, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Hawaii, California, Africa & more.

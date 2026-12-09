@@ -8,7 +8,7 @@
   <a href="{{ .Permalink }}" class="hero-top10-link">
     <div class="hero-top10-thumb">
       {{ if .Params.thumbnail }}
-      <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}" class="hero-top10-img" loading="eager">
+      <img src="{{ .Params.thumbnail }}" alt="{{ partial "display-title.html" .Title }}" class="hero-top10-img" loading="eager">
       {{ end }}
       <span class="play-btn">
         <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor"><polygon points="5,3 19,12 5,21"/></svg>
@@ -16,7 +16,7 @@
     </div>
     <div class="hero-top10-info">
       <span class="badge">Weekly Top 10</span>
-      <h1>{{ .Title }}</h1>
+      <h1>{{ partial "display-title.html" .Title }}</h1>
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
     </div>
   </a>
@@ -38,10 +38,10 @@
       {{ range first 4 . }}
       <a href="{{ .Permalink }}" class="top10-card">
         {{ if .Params.thumbnail }}
-        <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}" loading="lazy">
+        <img src="{{ .Params.thumbnail }}" alt="{{ partial "display-title.html" .Title }}" loading="lazy">
         {{ end }}
         <div class="top10-card-info">
-          <h3>{{ .Title }}</h3>
+          <h3>{{ partial "display-title.html" .Title }}</h3>
         </div>
       </a>
       {{ end }}
@@ -64,20 +64,20 @@
       {{ with $pinned1 }}
       <a href="{{ .Permalink }}" class="clip-card">
         {{ if .Params.thumbnail }}
-        <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}" loading="lazy">
+        <img src="{{ .Params.thumbnail }}" alt="{{ partial "display-title.html" .Title }}" loading="lazy">
         {{ end }}
         <div class="clip-card-body">
-          <h3>{{ .Title }}</h3>
+          <h3>{{ partial "display-title.html" .Title }}</h3>
         </div>
       </a>
       {{ end }}
       {{ with $pinned2 }}
       <a href="{{ .Permalink }}" class="clip-card">
         {{ if .Params.thumbnail }}
-        <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}" loading="lazy">
+        <img src="{{ .Params.thumbnail }}" alt="{{ partial "display-title.html" .Title }}" loading="lazy">
         {{ end }}
         <div class="clip-card-body">
-          <h3>{{ .Title }}</h3>
+          <h3>{{ partial "display-title.html" .Title }}</h3>
         </div>
       </a>
       {{ end }}
@@ -85,10 +85,10 @@
       {{ if and (ne .Params.video_id "T2xWCk0BNfk") (ne .Params.video_id "_4fgttapCM0") }}
       <a href="{{ .Permalink }}" class="clip-card">
         {{ if .Params.thumbnail }}
-        <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}" loading="lazy">
+        <img src="{{ .Params.thumbnail }}" alt="{{ partial "display-title.html" .Title }}" loading="lazy">
         {{ end }}
         <div class="clip-card-body">
-          <h3>{{ .Title }}</h3>
+          <h3>{{ partial "display-title.html" .Title }}</h3>
         </div>
       </a>
       {{ end }}
@@ -113,10 +113,10 @@
     <a href="{{ .Permalink }}" class="short-card">
       {{ if .Params.thumbnail }}
       <div class="short-thumb">
-        <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}" loading="lazy">
+        <img src="{{ .Params.thumbnail }}" alt="{{ partial "display-title.html" .Title }}" loading="lazy">
       </div>
       {{ end }}
-      <span class="short-title">{{ .Title }}</span>
+      <span class="short-title">{{ partial "display-title.html" .Title }}</span>
     </a>
     {{ end }}
   </div>
