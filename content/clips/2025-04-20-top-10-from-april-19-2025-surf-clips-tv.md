@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from April 19, 2025 – Surf Clips TV"
+title: "TOP 10 from April 19, 2025 – Surfing TV"
 date: 2025-04-20T04:08:29Z
-description: "Watch TOP 10 from April 19, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from April 19, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "oASA4-LwIvQ"
 thumbnail: "https://i.ytimg.com/vi/oASA4-LwIvQ/maxresdefault.jpg"
@@ -12,5 +12,5 @@ duration: 169
 views: 5348
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/oASA4-LwIvQ" title="TOP 10 from April 19, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/oASA4-LwIvQ" title="TOP 10 from April 19, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

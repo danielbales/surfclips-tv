@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from June 26, 2025 – Surf Clips TV"
+title: "TOP 10 from June 26, 2025 – Surfing TV"
 date: 2025-06-26T20:20:04Z
-description: "Watch TOP 10 from June 26, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from June 26, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "uRms7OxwsYA"
 thumbnail: "https://i.ytimg.com/vi/uRms7OxwsYA/sddefault.jpg"
@@ -21,5 +21,5 @@ surfers:
   - "Capturando Olas"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/uRms7OxwsYA" title="TOP 10 from June 26, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/uRms7OxwsYA" title="TOP 10 from June 26, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

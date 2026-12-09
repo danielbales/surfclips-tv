@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from March 11, 2025 – Surf Clips TV"
+title: "TOP 10 from March 11, 2025 – Surfing TV"
 date: 2025-03-12T04:33:05Z
-description: "Watch TOP 10 from March 11, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from March 11, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "OkMmA6WO_6s"
 thumbnail: "https://i.ytimg.com/vi/OkMmA6WO_6s/maxresdefault.jpg"
@@ -12,5 +12,5 @@ duration: 195
 views: 507
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/OkMmA6WO_6s" title="TOP 10 from March 11, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/OkMmA6WO_6s" title="TOP 10 from March 11, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

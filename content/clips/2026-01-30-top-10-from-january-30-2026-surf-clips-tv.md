@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from January 30, 2026 – Surf Clips TV"
+title: "TOP 10 from January 30, 2026 – Surfing TV"
 date: 2026-01-30T18:33:28Z
 description: "Surfing from South America, Indonesia, Hawaii & more."
 draft: false
@@ -23,7 +23,7 @@ surfers:
   - "Nami Densetsu(surflegend)"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/Q5UleISamPs" title="TOP 10 from January 30, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/Q5UleISamPs" title="TOP 10 from January 30, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from South America, Indonesia, Hawaii & more.

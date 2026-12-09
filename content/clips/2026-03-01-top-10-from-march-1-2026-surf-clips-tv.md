@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from March 1, 2026 – Surf Clips TV"
+title: "TOP 10 from March 1, 2026 – Surfing TV"
 date: 2026-03-01T15:36:33Z
 description: "Surfing from Hawaii, Indonesia, Europe & more."
 draft: false
@@ -19,7 +19,7 @@ surfers:
   - "Ericeira Raw Surf"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/M6zAOm_98-Q" title="TOP 10 from March 1, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/M6zAOm_98-Q" title="TOP 10 from March 1, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Hawaii, Indonesia, Europe & more.

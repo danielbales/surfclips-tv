@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from March 7, 2026 – Surf Clips TV"
+title: "TOP 10 from March 7, 2026 – Surfing TV"
 date: 2026-03-07T23:16:33Z
 description: "Surfing from South America, Hawaii, Europe & more."
 draft: false
@@ -20,7 +20,7 @@ surfers:
   - "Sebastian Gomez Del Castillo"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/rpSg3RPWdIE" title="TOP 10 from March 7, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/rpSg3RPWdIE" title="TOP 10 from March 7, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from South America, Hawaii, Europe & more.

@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from October 4, 2026 – Surf Clips TV"
+title: "TOP 10 from October 4, 2026 – Surfing TV"
 date: 2026-10-04T14:16:23Z
 draft: false
 description: "Surfing from Africa, The Old World, California & more."
@@ -21,7 +21,7 @@ surfers:
 ---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/6dpzhLmIXCM" title="TOP 10 from October 4, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/6dpzhLmIXCM" title="TOP 10 from October 4, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Africa, The Old World, California & more.

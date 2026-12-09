@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from November 5, 2024 – Surf Clips TV"
+title: "TOP 10 from November 5, 2024 – Surfing TV"
 date: 2024-11-05T20:57:43Z
-description: "Watch TOP 10 from November 5, 2024 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from November 5, 2024 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "-ulcrJvu9Pg"
 thumbnail: "https://i.ytimg.com/vi/-ulcrJvu9Pg/maxresdefault.jpg"
@@ -12,5 +12,5 @@ duration: 198
 views: 954
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/-ulcrJvu9Pg" title="TOP 10 from November 5, 2024 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/-ulcrJvu9Pg" title="TOP 10 from November 5, 2024 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

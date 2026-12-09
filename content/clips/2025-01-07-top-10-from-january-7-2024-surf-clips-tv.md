@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from January 7, 2024 – Surf Clips TV"
+title: "TOP 10 from January 7, 2024 – Surfing TV"
 date: 2025-01-07T19:57:30Z
-description: "Watch TOP 10 from January 7, 2024 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from January 7, 2024 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "OeBMHDNAdM4"
 thumbnail: "https://i.ytimg.com/vi/OeBMHDNAdM4/maxresdefault.jpg"
@@ -12,5 +12,5 @@ duration: 160
 views: 778
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/OeBMHDNAdM4" title="TOP 10 from January 7, 2024 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/OeBMHDNAdM4" title="TOP 10 from January 7, 2024 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

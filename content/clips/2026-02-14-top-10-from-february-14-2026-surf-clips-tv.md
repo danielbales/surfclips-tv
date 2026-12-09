@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from February 14, 2026 – Surf Clips TV"
+title: "TOP 10 from February 14, 2026 – Surfing TV"
 date: 2026-02-14T23:47:24Z
 description: "Surfing from Hawaii, California, Hawaii & more."
 draft: false
@@ -19,7 +19,7 @@ surfers:
   - "Surf n Sea Bali"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/EgrSgkFyH7Y" title="TOP 10 from February 14, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/EgrSgkFyH7Y" title="TOP 10 from February 14, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Hawaii, California, Hawaii & more.

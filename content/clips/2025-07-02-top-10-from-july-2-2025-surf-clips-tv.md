@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from July 2, 2025 – Surf Clips TV"
+title: "TOP 10 from July 2, 2025 – Surfing TV"
 date: 2025-07-02T23:08:12Z
-description: "Watch TOP 10 from July 2, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from July 2, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "d4Te_d_rtxk"
 thumbnail: "https://i.ytimg.com/vi/d4Te_d_rtxk/sddefault.jpg"
@@ -22,5 +22,5 @@ surfers:
   - "Enrique Ariitu"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/d4Te_d_rtxk" title="TOP 10 from July 2, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/d4Te_d_rtxk" title="TOP 10 from July 2, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

@@ -1,5 +1,5 @@
 ---
-title: "Surf Clips TV Live Stream"
+title: "Surfing TV Live Stream"
 date: 2026-10-14T04:28:56Z
 draft: true
 description: "Surf Store Merch: surf-clips-tv-shop.fourthwall.com [enter description here]"
@@ -14,7 +14,7 @@ views: 117
 ---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/tTGpMIy2bzw" title="Surf Clips TV Live Stream" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/tTGpMIy2bzw" title="Surfing TV Live Stream" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surf Store Merch: 

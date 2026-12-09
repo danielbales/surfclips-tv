@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from March 15, 2026 – Surf Clips TV"
+title: "TOP 10 from March 15, 2026 – Surfing TV"
 date: 2026-03-16T01:06:46Z
 description: "Surfing from Hawaii, Indonesia, Fiji & more."
 draft: false
@@ -21,7 +21,7 @@ surfers:
   - "Josh Kerr"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/Wm05T42_m7o" title="TOP 10 from March 15, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/Wm05T42_m7o" title="TOP 10 from March 15, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Hawaii, Indonesia, Fiji & more.

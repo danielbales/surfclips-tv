@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from October 16, 2025 – Surf Clips TV"
+title: "TOP 10 from October 16, 2025 – Surfing TV"
 date: 2025-10-16T13:54:30Z
-description: "Watch TOP 10 from October 16, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from October 16, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "JwDFUUZEDmo"
 thumbnail: "https://i.ytimg.com/vi/JwDFUUZEDmo/sddefault.jpg"
@@ -22,5 +22,5 @@ surfers:
   - "Rincon Surf Videos"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/JwDFUUZEDmo" title="TOP 10 from October 16, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/JwDFUUZEDmo" title="TOP 10 from October 16, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

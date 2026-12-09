@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from January 11, 2026 – Surf Clips TV"
+title: "TOP 10 from January 11, 2026 – Surfing TV"
 date: 2026-01-09T19:06:00Z
 description: "Surfing from Panama, Indonesia, California & more."
 draft: false
@@ -21,7 +21,7 @@ surfers:
   - "Kale Brock"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/WdEcfxD65nw" title="TOP 10 from January 11, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/WdEcfxD65nw" title="TOP 10 from January 11, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Panama, Indonesia, California & more.

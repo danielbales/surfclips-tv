@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from May 9, 2025 – Surf Clips TV"
+title: "TOP 10 from May 9, 2025 – Surfing TV"
 date: 2025-05-09T22:00:29Z
-description: "Watch TOP 10 from May 9, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from May 9, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "PbK-gFBNxUY"
 thumbnail: "https://i.ytimg.com/vi/PbK-gFBNxUY/maxresdefault.jpg"
@@ -20,5 +20,5 @@ surfers:
   - "Manea Fabisch and Billabong"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/PbK-gFBNxUY" title="TOP 10 from May 9, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/PbK-gFBNxUY" title="TOP 10 from May 9, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

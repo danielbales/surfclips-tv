@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from October 31, 2025 – Surf Clips TV"
+title: "TOP 10 from October 31, 2025 – Surfing TV"
 date: 2025-10-30T20:00:16Z
-description: "Watch TOP 10 from October 31, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from October 31, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "cwv6pcjzDyM"
 thumbnail: "https://i.ytimg.com/vi/cwv6pcjzDyM/sddefault.jpg"
@@ -20,5 +20,5 @@ surfers:
   - "Surfing Visions"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/cwv6pcjzDyM" title="TOP 10 from October 31, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/cwv6pcjzDyM" title="TOP 10 from October 31, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

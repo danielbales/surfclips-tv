@@ -1,5 +1,5 @@
 ---
-title: "Pulled in deep, came out standing | Surf Clips TV"
+title: "Pulled in deep, came out standing | Surfing TV"
 date: 2026-11-27T17:21:13Z
 draft: true
 description: "A deep one, then a clean stand-up exit. See more in our weekly Top 10. Footage: Ericeira Raw Surf, 100% OFF BARRELS (Black Friday Special \"Sale\")..."
@@ -14,7 +14,7 @@ views: 0
 ---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/W8Xkz3YkbzM" title="Pulled in deep, came out standing | Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/W8Xkz3YkbzM" title="Pulled in deep, came out standing | Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 A deep one, then a clean stand-up exit. See more in our weekly Top 10.

@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from December 11, 2025 – Surf Clips TV"
+title: "TOP 10 from December 11, 2025 – Surfing TV"
 date: 2025-12-11T22:44:26Z
 description: "Surfing from Indonesia, Hawaii, South America & more."
 draft: false
@@ -21,7 +21,7 @@ surfers:
   - "Shaka Media"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/ekO9Yx4YB3A" title="TOP 10 from December 11, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/ekO9Yx4YB3A" title="TOP 10 from December 11, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Indonesia, Hawaii, South America & more.

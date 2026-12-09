@@ -1,7 +1,7 @@
 ---
-title: "TOP 10 from September 10, 2025 – Surf Clips TV"
+title: "TOP 10 from September 10, 2025 – Surfing TV"
 date: 2025-09-11T00:33:21Z
-description: "Watch TOP 10 from September 10, 2025 – Surf Clips TV on Surf Clips TV."
+description: "Watch TOP 10 from September 10, 2025 – Surfing TV on Surf Clips TV."
 draft: false
 video_id: "ei1J5babXMI"
 thumbnail: "https://i.ytimg.com/vi/ei1J5babXMI/sddefault.jpg"
@@ -18,5 +18,5 @@ surfers:
   - "Soli Bailey"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/ei1J5babXMI" title="TOP 10 from September 10, 2025 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/ei1J5babXMI" title="TOP 10 from September 10, 2025 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

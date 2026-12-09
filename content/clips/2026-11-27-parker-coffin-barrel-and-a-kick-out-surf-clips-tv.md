@@ -1,5 +1,5 @@
 ---
-title: "Parker Coffin, barrel and a kick out | Surf Clips TV"
+title: "Parker Coffin, barrel and a kick out | Surfing TV"
 date: 2026-11-27T17:37:43Z
 draft: true
 description: "Parker Coffin, deep under the curtain and out, then a kick out to finish it. See more in our weekly Top 10. Footage: CI Surfboards, RAW SESSION: Bobby..."
@@ -14,7 +14,7 @@ views: 0
 ---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/NV3dMFlNd2g" title="Parker Coffin, barrel and a kick out | Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/NV3dMFlNd2g" title="Parker Coffin, barrel and a kick out | Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Parker Coffin, deep under the curtain and out, then a kick out to finish it. See more in our weekly Top 10.

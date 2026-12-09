@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from October 9, 2026 – Surf Clips TV"
+title: "TOP 10 from October 9, 2026 – Surfing TV"
 date: 2026-10-09T17:46:25Z
 draft: false
 description: "Surfing from Africa, Indonesia & more."
@@ -23,7 +23,7 @@ surfers:
 ---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/3cWqKqcrmo0" title="TOP 10 from October 9, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/3cWqKqcrmo0" title="TOP 10 from October 9, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Africa, Indonesia & more.

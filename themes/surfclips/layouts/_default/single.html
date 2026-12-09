@@ -2,10 +2,10 @@
 <article class="section page-section">
   <header>
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-    <h1 class="page-title">{{ .Title }}</h1>
+    <h1 class="page-title">{{ partial "display-title.html" .Title }}</h1>
   </header>
   <div class="post-content">
-    {{ .Content }}
+    {{ partial "rebrand-title-attrs.html" .Content | safeHTML }}
   </div>
 </article>
 {{ end }}

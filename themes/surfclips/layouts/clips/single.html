@@ -12,7 +12,7 @@
 {
   "@context": "https://schema.org",
   "@type": "VideoObject",
-  "name": {{ .Title | jsonify | safeJS }},
+  "name": {{ partial "display-title.html" .Title | jsonify | safeJS }},
   "description": {{ $schemaDesc | jsonify | safeJS }},
   "thumbnailUrl": ["{{ .Params.thumbnail }}"],
   "uploadDate": "{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}",
@@ -29,7 +29,7 @@
     </div>
 
     <div class="clip-meta">
-      <h1>{{ .Title }}</h1>
+      <h1>{{ partial "display-title.html" .Title }}</h1>
       <div class="clip-meta-row">
         <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
         <a href="https://www.youtube.com/watch?v={{ .Params.video_id }}" target="_blank" rel="noopener" class="yt-link">
@@ -40,7 +40,7 @@
     </div>
 
     <div class="clip-description">
-      {{ .Content }}
+      {{ partial "rebrand-title-attrs.html" .Content | safeHTML }}
     </div>
 
     {{/* Surfer list for Top 10 clips */}}
@@ -74,10 +74,10 @@
     {{ range . }}
     <a href="{{ .Permalink }}" class="clip-card">
       {{ if .Params.thumbnail }}
-      <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}" loading="lazy">
+      <img src="{{ .Params.thumbnail }}" alt="{{ partial "display-title.html" .Title }}" loading="lazy">
       {{ end }}
       <div class="clip-card-body">
-        <h3>{{ .Title }}</h3>
+        <h3>{{ partial "display-title.html" .Title }}</h3>
         <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time>
       </div>
     </a>

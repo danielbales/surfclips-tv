@@ -1,7 +1,7 @@
 ---
-title: "Wilbur Kookmeyer is back (coming to Surf Clips TV!!)"
+title: "Wilbur Kookmeyer is back (coming to Surfing TV!!)"
 date: 2026-04-23T23:02:26Z
-description: "Watch Wilbur Kookmeyer is back (coming to Surf Clips TV!!) on Surf Clips TV."
+description: "Watch Wilbur Kookmeyer is back (coming to Surfing TV!!) on Surf Clips TV."
 draft: false
 video_id: "cn2I5-ajy2Y"
 thumbnail: "https://i.ytimg.com/vi/cn2I5-ajy2Y/maxresdefault.jpg"
@@ -12,5 +12,5 @@ duration: 30
 visibility: "unlisted"
 ---
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/cn2I5-ajy2Y" title="Wilbur Kookmeyer is back (coming to Surf Clips TV!!)" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/cn2I5-ajy2Y" title="Wilbur Kookmeyer is back (coming to Surfing TV!!)" allowfullscreen loading="lazy"></iframe>
 </div>

@@ -1,5 +1,5 @@
 ---
-title: "TOP 10 from October 13, 2026 – Surf Clips TV"
+title: "TOP 10 from October 13, 2026 – Surfing TV"
 date: 2026-10-14T19:33:29Z
 draft: true
 description: "Surfing from Portugal, Bali, Hawaii & more."
@@ -22,7 +22,7 @@ surfers:
 ---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/W3v_FYxEzvI" title="TOP 10 from October 13, 2026 – Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/W3v_FYxEzvI" title="TOP 10 from October 13, 2026 – Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Surfing from Portugal, Bali, Hawaii & more.

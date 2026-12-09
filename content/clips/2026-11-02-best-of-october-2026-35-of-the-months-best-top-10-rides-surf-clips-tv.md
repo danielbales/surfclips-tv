@@ -1,8 +1,8 @@
 ---
-title: "Best of October 2026: 35 of the Month's Best Top 10 Rides | Surf Clips TV"
+title: "Best of October 2026: 35 of the Month's Best Top 10 Rides | Surfing TV"
 date: 2026-11-02T23:48:08Z
 draft: false
-description: "Watch Best of October 2026: 35 of the Month's Best Top 10 Rides | Surf Clips TV on Surf Clips TV."
+description: "Watch Best of October 2026: 35 of the Month's Best Top 10 Rides | Surfing TV on Surf Clips TV."
 video_id: "esc0h6T0xlU"
 thumbnail: "https://i.ytimg.com/vi/esc0h6T0xlU/maxresdefault.jpg"
 tags: ["Barron Mamiya", "Best of October 2026", "Conor Kennedy", "Desert Point", "John John Florence", "Jordy Smith", "Mentawais", "October 2026 surf", "Peru surfing", "Pipeline"]
@@ -42,5 +42,5 @@ surfers:
 ---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/esc0h6T0xlU" title="Best of October 2026: 35 of the Month&#x27;s Best Top 10 Rides | Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/esc0h6T0xlU" title="Best of October 2026: 35 of the Month&#x27;s Best Top 10 Rides | Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>

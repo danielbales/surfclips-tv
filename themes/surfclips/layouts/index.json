@@ -4,7 +4,7 @@
   {{- $surfers := .Params.surfers | default slice -}}
   {{- $tags := .Params.tags | default slice -}}
   {{- $entry := dict
-    "title" .Title
+    "title" (partial "display-title.html" .Title)
     "url" .Permalink
     "thumbnail" .Params.thumbnail
     "date" (.Date.Format "Jan 2, 2006")

@@ -1,0 +1,6 @@
+{{- /*
+  Display form of a stored YouTube title.
+  The sync keeps the original title for the filename/slug. Every visible title
+  swaps the old channel name here, so a later sync cannot bring it back.
+*/ -}}
+{{- return replace . "Surf Clips TV" "Surfing TV" -}}

@@ -15,10 +15,10 @@
     {{ range . }}
     <a href="{{ .Permalink }}" class="top10-card" data-date="{{ .Date.Unix }}" data-views="{{ .Params.views | default 0 }}">
       {{ if .Params.thumbnail }}
-      <img src="{{ .Params.thumbnail }}" alt="{{ .Title }}" loading="lazy">
+      <img src="{{ .Params.thumbnail }}" alt="{{ partial "display-title.html" .Title }}" loading="lazy">
       {{ end }}
       <div class="top10-card-info">
-        <h3>{{ .Title }}</h3>
+        <h3>{{ partial "display-title.html" .Title }}</h3>
         <span class="top10-views">{{ lang.FormatNumber 0 (.Params.views | default 0) }} views</span>
       </div>
     </a>

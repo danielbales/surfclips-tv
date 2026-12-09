@@ -1,5 +1,5 @@
 ---
-title: "Best of November 2026 | Surf Clips TV"
+title: "Best of November 2026 | Surfing TV"
 date: 2026-11-27T05:10:14Z
 draft: true
 description: "The Best of November 2026: the top 3 rides from each of our four weekly Top 10s in one watch, from Mavericks, Tahiti, Fiji, Morocco, Mexico, Indonesia,..."
@@ -14,7 +14,7 @@ views: 0
 ---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/n7ibRUCoxrc" title="Best of November 2026 | Surf Clips TV" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/n7ibRUCoxrc" title="Best of November 2026 | Surfing TV" allowfullscreen loading="lazy"></iframe>
 </div>
 
 The Best of November 2026: the top 3 rides from each of our four weekly Top 10s in one watch, from Mavericks, Tahiti, Fiji, Morocco, Mexico, Indonesia, South Africa, Hawaii, Australia and Asia. Real rides, no commentary.
