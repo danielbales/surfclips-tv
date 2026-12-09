@@ -25,9 +25,10 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-R0DG8XXPZ5"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-R0DG8XXPZ5');</script>
 
-  <link rel="icon" type="image/jpeg" href="{{ "images/sctv-logo.jpg" | absURL }}">
-  <link rel="apple-touch-icon" href="{{ "images/sctv-logo.jpg" | absURL }}">
-  <link rel="stylesheet" href="{{ "css/style.css" | absURL }}?v=11">
+  {{/* Root-relative so style-src/img-src 'self' allows these on surfing-tv.com and www. */}}
+  <link rel="icon" type="image/jpeg" href="{{ "images/sctv-logo.jpg" | relURL }}">
+  <link rel="apple-touch-icon" href="{{ "images/sctv-logo.jpg" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}?v=11">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lite-youtube-embed@0.3.4/src/lite-yt-embed.css">
   <script src="https://cdn.jsdelivr.net/npm/lite-youtube-embed@0.3.4/src/lite-yt-embed.js" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,7 +39,7 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="logo">
-        <img src="{{ "images/sctv-logo.jpg" | absURL }}" alt="Surfing TV" class="logo-icon" width="36" height="36">
+        <img src="{{ "images/sctv-logo.jpg" | relURL }}" alt="Surfing TV" class="logo-icon" width="36" height="36">
         <span class="logo-text">Surfing TV</span>
       </a>
       <nav class="site-nav">
