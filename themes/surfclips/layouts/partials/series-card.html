@@ -1,0 +1,9 @@
+<a href="{{ .Permalink }}" class="clip-card series-card">
+  {{ if .Params.thumbnail }}
+  <img src="{{ .Params.thumbnail }}" alt="{{ partial "display-title.html" .Title }}" loading="lazy">
+  {{ end }}
+  <div class="clip-card-body">
+    {{ with .Params.series_label }}<span class="series-kicker">{{ . }}</span>{{ end }}
+    <h3>{{ partial "display-title.html" .Title }}</h3>
+  </div>
+</a>

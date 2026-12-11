@@ -495,6 +495,30 @@ img { display: block; max-width: 100%; }
   padding: 0.75rem 0.875rem;
 }
 
+.series-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.series-kicker {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.3rem;
+}
+
+.series-intro {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  max-width: 40rem;
+  margin: 0 0 1.25rem;
+}
+
 .clip-card-body h3 {
   font-size: 0.85rem;
   font-weight: 600;
@@ -1152,6 +1176,7 @@ img { display: block; max-width: 100%; }
   .home-split { grid-template-columns: 1fr; }
   .top10s-grid { grid-template-columns: repeat(2, 1fr); }
   .clips-grid { grid-template-columns: repeat(2, 1fr); }
+  .series-grid { grid-template-columns: repeat(2, 1fr); }
   .shop-grid { grid-template-columns: repeat(2, 1fr); }
   .merch-bottom-grid { grid-template-columns: repeat(2, 1fr); }
   .archive-grid { grid-template-columns: repeat(2, 1fr); }
@@ -1180,6 +1205,7 @@ img { display: block; max-width: 100%; }
   .hero-top10-info h1 { font-size: 1rem; }
   .top10s-grid { grid-template-columns: repeat(2, 1fr); }
   .clips-grid { grid-template-columns: repeat(2, 1fr); }
+  .series-grid { grid-template-columns: repeat(2, 1fr); }
   .shop-grid { grid-template-columns: repeat(2, 1fr); }
   .short-card { flex: 0 0 150px; }
   .short-thumb { width: 150px; height: 85px; }

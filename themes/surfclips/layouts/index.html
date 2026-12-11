@@ -99,6 +99,34 @@
 
 </div>
 
+{{/* Interviews and series. Six or fewer show in full. After that, keep four Between Sets and two Legends so one series cannot take the row. */}}
+{{ $publicPages := where .Site.RegularPages "Params.visibility" "public" }}
+{{ $seriesPages := where $publicPages "Params.series" "in" (slice "between-sets" "legends") }}
+{{ $seriesCount := len $seriesPages }}
+{{ with $seriesPages }}
+<section class="section series-section">
+  <div class="section-bar">
+    <h2 class="section-title">Interviews &amp; Series</h2>
+    <a href="{{ "interviews/" | absURL }}" class="section-link">View all</a>
+  </div>
+  <div class="series-grid">
+    {{ $betweenShown := 0 }}
+    {{ $legendsShown := 0 }}
+    {{ range . }}
+      {{ $isBetween := eq .Params.series "between-sets" }}
+      {{ $show := le $seriesCount 6 }}
+      {{ if not $show }}
+        {{ if and $isBetween (lt $betweenShown 4) }}{{ $show = true }}{{ end }}
+        {{ if and (not $isBetween) (lt $legendsShown 2) }}{{ $show = true }}{{ end }}
+      {{ end }}
+      {{ if $show }}
+        {{ partial "series-card.html" . }}
+        {{ if $isBetween }}{{ $betweenShown = add $betweenShown 1 }}{{ else }}{{ $legendsShown = add $legendsShown 1 }}{{ end }}
+      {{ end }}
+    {{ end }}
+  </div>
+</section>
+{{ end }}
 
 {{/* Shorts - horizontal rail */}}
 {{ $shorts := where .Site.RegularPages "Params.clip_type" "short" }}
