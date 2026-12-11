@@ -5,6 +5,10 @@ YouTube mirror for surfing-tv.com
 Pulls all uploads from Surfing TV and generates a Hugo page per video:
 title, embed, thumbnail, and description. Skips videos that already have pages.
 
+Weekly Top 10 pages on the live site are also pulled from the public RSS feed
+by scripts/sync_top10_rss.py, so a new countdown still publishes when this
+OAuth sync is not running on that branch.
+
 Uses the YouTube Data API with existing WorldwideWaves OAuth credentials.
 
 Usage:
