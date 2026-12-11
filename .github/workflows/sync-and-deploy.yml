@@ -62,3 +62,50 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy public --project-name surfclips-tv
+
+  # GitHub runs this cron only from the default branch (main). The live site
+  # is surfing-tv-rebrand, so this job syncs that branch from the public RSS
+  # feed and deploys it. A push with the default token does not start another
+  # workflow, so the deploy stays in this job.
+  sync-surfing-tv:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: surfing-tv-rebrand
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync weekly Top 10s from the YouTube RSS feed
+        run: python3 scripts/sync_top10_rss.py
+
+      - name: Commit new Top 10s
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain content/)" ]; then
+            git add content/clips/
+            git commit -m "Sync weekly Top 10 from YouTube RSS"
+            git push origin HEAD:surfing-tv-rebrand
+          fi
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.160.0'
+          extended: true
+
+      - name: Build
+        run: hugo --minify --baseURL "${SITE_BASE_URL:-https://surfing-tv.com}"
+        env:
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+
+      - name: Deploy to Cloudflare Workers (static assets)
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4"
+          command: deploy --name calm-shadow-9aee --assets ./public --compatibility-date 2026-12-04
