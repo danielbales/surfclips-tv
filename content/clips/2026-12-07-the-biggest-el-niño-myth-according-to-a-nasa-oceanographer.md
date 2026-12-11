@@ -11,8 +11,6 @@ clip_type: "clip"
 duration: 112
 visibility: "public"
 views: 0
-series: "between-sets"
-series_label: "Between Sets"
 ---
 
 <div class="video-embed">

@@ -501,6 +501,16 @@ img { display: block; max-width: 100%; }
   gap: 1rem;
 }
 
+.series-subhead {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0.35rem 0 0.75rem;
+}
+
+.series-subhead + .series-grid {
+  margin-bottom: 1.25rem;
+}
+
 .series-kicker {
   display: block;
   font-size: 0.65rem;

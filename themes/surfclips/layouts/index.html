@@ -99,10 +99,22 @@
 
 </div>
 
-{{/* Interviews and series. Six or fewer show in full. After that, keep four Between Sets and two Legends so one series cannot take the row. */}}
+{{/* Four full episodes at most. Two seats each, then leftover seats go to whichever series has more. */}}
 {{ $publicPages := where .Site.RegularPages "Params.visibility" "public" }}
 {{ $seriesPages := where $publicPages "Params.series" "in" (slice "between-sets" "legends") }}
-{{ $seriesCount := len $seriesPages }}
+{{ $between := where $seriesPages "Params.series" "eq" "between-sets" }}
+{{ $legends := where $seriesPages "Params.series" "eq" "legends" }}
+{{ $bCount := len $between }}
+{{ $lCount := len $legends }}
+{{ $bTake := 2 }}
+{{ $lTake := 2 }}
+{{ if lt $bCount 2 }}
+  {{ $bTake = $bCount }}
+  {{ $lTake = sub 4 $bCount }}
+{{ else if lt $lCount 2 }}
+  {{ $lTake = $lCount }}
+  {{ $bTake = sub 4 $lCount }}
+{{ end }}
 {{ with $seriesPages }}
 <section class="section series-section">
   <div class="section-bar">
@@ -110,19 +122,11 @@
     <a href="{{ "interviews/" | absURL }}" class="section-link">View all</a>
   </div>
   <div class="series-grid">
-    {{ $betweenShown := 0 }}
-    {{ $legendsShown := 0 }}
-    {{ range . }}
-      {{ $isBetween := eq .Params.series "between-sets" }}
-      {{ $show := le $seriesCount 6 }}
-      {{ if not $show }}
-        {{ if and $isBetween (lt $betweenShown 4) }}{{ $show = true }}{{ end }}
-        {{ if and (not $isBetween) (lt $legendsShown 2) }}{{ $show = true }}{{ end }}
-      {{ end }}
-      {{ if $show }}
-        {{ partial "series-card.html" . }}
-        {{ if $isBetween }}{{ $betweenShown = add $betweenShown 1 }}{{ else }}{{ $legendsShown = add $legendsShown 1 }}{{ end }}
-      {{ end }}
+    {{ range first $bTake $between }}
+    {{ partial "series-card.html" . }}
+    {{ end }}
+    {{ range first $lTake $legends }}
+    {{ partial "series-card.html" . }}
     {{ end }}
   </div>
 </section>
