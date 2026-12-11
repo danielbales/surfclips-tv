@@ -9,18 +9,19 @@ section until the watch page drops the members gate.
     python3 scripts/sync_series_rss.py
 
 Playlists (channel UCqDiN-l8JOa6xZA0NCTjffw):
-    Between Sets Podcast  PLO6izba3IbzA
-    Between Sets Clips    PLbPeGcZ_ow9k
-    Legends               PLbdN8gX9fc7s
+    Between Sets Podcast  PLO6izba3IbzA   full interviews
+    Legends               PLbdN8gX9fc7s   full episodes
 
-The Members Only playlist is not read. Playlist RSS still lists some
-members-only videos, so each id is checked on the watch page.
+Topic cuts live on Between Sets Clips and are not used. Shorts are not
+used. A logged-out watch page has to play. Members-only videos, including
+Dr. Chris Lowe's full interview until it is public, stay off.
 """
 
 import html
 import json
 import re
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime
@@ -28,9 +29,11 @@ from pathlib import Path
 
 CHANNEL_PLAYLISTS = (
     ("PLO6izba3IbzA", "between-sets", "Between Sets"),
-    ("PLbPeGcZ_ow9k", "between-sets", "Between Sets"),
     ("PLbdN8gX9fc7s", "legends", "Legends"),
 )
+# Full episodes run several minutes. Topic cuts in the library are under
+# three minutes, and Shorts are about a minute or less.
+LONG_FORM_SECONDS = 240
 
 CONTENT_DIR = Path(__file__).parent.parent / "content" / "clips"
 SITE_ORIGIN = "https://surfing-tv.com"
@@ -51,20 +54,31 @@ def fetch(url):
         return resp.read()
 
 
-def is_public_video(video_id):
-    """True when the watch page is not behind the members gate.
+def public_from_html(body):
+    """Logged-out playback. Members-only and removed videos stay out."""
+    if MEMBERS_GATE in body or "This video is unavailable" in body:
+        return False
+    if 'playabilityStatus":{"status":"ERROR"' in body:
+        return False
+    if 'playabilityStatus":{"status":"UNPLAYABLE"' in body and "members-only" in body:
+        return False
+    return True
 
-    YouTube's playlist RSS includes members-only videos. A logged-out watch
-    page says "members-only content like this video" for those, and asks a
-    bot to sign in for ordinary public videos. Only the members phrase excludes.
+
+def is_public_video(video_id):
+    """True when a logged-out viewer can play the video.
+
+    Playlist RSS includes members-only videos. A public video asks a bot to
+    sign in. A members video says "members-only content like this video".
     """
     url = f"https://www.youtube.com/watch?v={video_id}"
+    time.sleep(1.5)
     try:
         body = fetch(url).decode("utf-8", "replace")
     except Exception as exc:
-        print(f"  Could not check {video_id}, leaving it off the section: {exc}")
-        return False
-    return MEMBERS_GATE not in body
+        print(f"  Could not check {video_id}, leaving the page unchanged: {exc}")
+        return None
+    return public_from_html(body)
 
 
 def child_text(parent, tag, namespace=ATOM):
@@ -251,7 +265,36 @@ series_label: "{label}"
     return filename, content
 
 
+def is_long_form(text):
+    if front_matter_field(text, "clip_type") == "short":
+        return False
+    raw = front_matter_field(text, "duration") or "0"
+    try:
+        seconds = int(raw)
+    except ValueError:
+        seconds = 0
+    if seconds and seconds < LONG_FORM_SECONDS:
+        return False
+    return True
+
+
+def drop_short_form():
+    """Take topic cuts and Shorts back out of the section."""
+    if not CONTENT_DIR.exists():
+        return
+    for path in CONTENT_DIR.glob("*.md"):
+        text = path.read_text()
+        if not re.search(r'(?m)^series:\s*"', text):
+            continue
+        if is_long_form(text):
+            continue
+        path.write_text(clear_series_fields(text))
+        print(f"  Removed short-form: {path.name}")
+
+
 def sync():
+    print("Removing topic cuts and Shorts from the section")
+    drop_short_form()
     tagged = []
     skipped = []
     for playlist_id, series_id, label in CHANNEL_PLAYLISTS:
@@ -265,7 +308,18 @@ def sync():
         print(f"  {len(videos)} video(s) in the feed")
         for video in videos:
             paths = pages_for_video(video["id"])
-            if not is_public_video(video["id"]):
+            if paths and not is_long_form(paths[0].read_text()):
+                for path in paths:
+                    text = path.read_text()
+                    if re.search(r'(?m)^series:\s*"', text):
+                        path.write_text(clear_series_fields(text))
+                        print(f"  Removed short-form: {path.name}")
+                print(f"  Not a full episode: {video['title']}")
+                continue
+            public = is_public_video(video["id"])
+            if public is None:
+                continue
+            if not public:
                 for path in paths:
                     text = path.read_text()
                     if 'series:' in text:
@@ -306,7 +360,7 @@ def sync():
                 if re.search(r'^series:\s*"', extra_text, re.MULTILINE):
                     extra.write_text(clear_series_fields(extra_text))
                     print(f"  Cleared duplicate: {extra.name}")
-    print(f"Public series videos: {len(tagged)}. Held back: {len(skipped)}.")
+    print(f"Public full episodes: {len(tagged)}. Held back: {len(skipped)}.")
     return tagged, skipped
 
 
@@ -316,8 +370,11 @@ def self_check():
         'playabilityStatus":{"status":"UNPLAYABLE","reason":'
         '"Join this channel to get access to members-only content like this video, and other exclusive perks."}'
     )
-    if MEMBERS_GATE in public_html or MEMBERS_GATE not in members_html:
+    if not public_from_html(public_html) or public_from_html(members_html):
         raise SystemExit("members gate check failed")
+    unavailable = 'playabilityStatus":{"status":"ERROR","reason":"This video is unavailable"'
+    if public_from_html(unavailable):
+        raise SystemExit("unavailable videos must stay off the section")
     sample = "Line\nhttps://surfclips.tv/shop\nhttps://surfing-tv.com\n"
     cleaned = clean_site_links(sample)
     if "surfclips.tv" in cleaned.lower() or "/shop" in cleaned.lower():

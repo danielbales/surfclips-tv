@@ -1,15 +1,28 @@
 {{ define "main" }}
 <section class="section page-section">
   <h1 class="page-title">Interviews &amp; Series</h1>
-  <p class="series-intro">Full interviews and series from Surfing TV. Between Sets is one expert, no filler. Legends is the longer stories.</p>
+  <p class="series-intro">Full Between Sets interviews and Legends episodes. Topic cuts and Shorts stay on the rest of the site.</p>
   {{ $publicPages := where .Site.RegularPages "Params.visibility" "public" }}
   {{ $seriesPages := where $publicPages "Params.series" "in" (slice "between-sets" "legends") }}
-  {{ with $seriesPages }}
+  {{ $between := where $seriesPages "Params.series" "eq" "between-sets" }}
+  {{ $legends := where $seriesPages "Params.series" "eq" "legends" }}
+  {{ if or $between $legends }}
+  {{ with $between }}
+  <h2 class="series-subhead">Between Sets</h2>
   <div class="series-grid">
     {{ range . }}
     {{ partial "series-card.html" . }}
     {{ end }}
   </div>
+  {{ end }}
+  {{ with $legends }}
+  <h2 class="series-subhead">Legends</h2>
+  <div class="series-grid">
+    {{ range . }}
+    {{ partial "series-card.html" . }}
+    {{ end }}
+  </div>
+  {{ end }}
   {{ else }}
   <p class="search-empty">New interviews show up here once they are public on YouTube.</p>
   {{ end }}
