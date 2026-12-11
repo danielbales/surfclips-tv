@@ -278,6 +278,17 @@ def main():
     except Exception as exc:
         print(f"Top 10 RSS sync failed: {exc}", file=sys.stderr)
         return 1
+    # The scheduled job on main runs this file. Series pages have to be
+    # refreshed here too, or a newly public interview never reaches the site.
+    try:
+        from sync_series_rss import self_check as series_check
+        from sync_series_rss import sync as sync_series
+
+        series_check()
+        sync_series()
+    except Exception as exc:
+        print(f"Series RSS sync failed: {exc}", file=sys.stderr)
+        return 1
     return 0
 
 

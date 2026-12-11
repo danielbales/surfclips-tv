@@ -11,6 +11,8 @@ clip_type: "clip"
 duration: 459
 visibility: "public"
 views: 1576
+series: "legends"
+series_label: "Legends"
 ---
 
 <div class="video-embed">
@@ -68,4 +70,4 @@ Narration: ElevenLabs ("Brandon")
 Ambience: Jarrod Stanley (CC0), Wikimedia Commons
 Sources differ on some details, such as Garrett's hometown and who counts as Surfline's founders. Where they disagree, the narration uses Garrett's own words or hedges. Surfline did not take part in this video.
 If you've got an opinion on surf cams, leave it in the comments.
-https://surfclips.tv
+https://surfing-tv.com

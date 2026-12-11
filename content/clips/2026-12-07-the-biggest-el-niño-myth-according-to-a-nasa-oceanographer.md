@@ -1,7 +1,7 @@
 ---
 title: "The Biggest El Niño Myth, According to a NASA Oceanographer"
-date: 2026-12-07T00:23:00Z
-draft: true
+date: 2026-12-10T17:00:18Z
+draft: false
 description: "NASA JPL oceanographer Dr. Josh Willis explains El Niño in plain terms and the one thing he says people forget: El Niño lives in the ocean. If it were..."
 video_id: "GY3wLLXKAmo"
 thumbnail: "https://i.ytimg.com/vi/GY3wLLXKAmo/maxresdefault.jpg"
@@ -9,8 +9,10 @@ tags: ["El Nino explained", "what is El Nino", "El Nino myths", "El Nino 2026", 
 type: "clips"
 clip_type: "clip"
 duration: 112
-visibility: "private"
+visibility: "public"
 views: 0
+series: "between-sets"
+series_label: "Between Sets"
 ---
 
 <div class="video-embed">
@@ -29,4 +31,4 @@ Chapters
 Guest: Dr. Josh Willis, oceanographer, NASA Jet Propulsion Laboratory
 Footage: NASA/JPL-Caltech, NASA SVS, NASA Goddard, NOAA, Red Bull Surfing, Tucker Wooding, DroneGuy650, James Rymer, Geometria Liquida, Off Da Lip, StudioTM, Kevin Mendez, Ventura County Fire / KTLA 5, FOX 11 Los Angeles.
 Follow Surfing TV for the next interview.
-https://surfclips.tv
+https://surfing-tv.com
