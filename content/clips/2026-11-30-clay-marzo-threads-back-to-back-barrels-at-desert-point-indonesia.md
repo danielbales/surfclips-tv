@@ -20,5 +20,5 @@ views: 1654
 Clay Marzo threads two heavy barrel sections back to back at Desert Point, Indonesia.
 Clip from Blak Bear Surf Club (@blakbearsurfclub), CLAYHEM INDONESIA | MARZO FT. THE BOYS: https://youtu.be/GZQvlNTtgN4
 Full Top 10 on the channel
-Wilbur merch! https://surfclips.tv/shop
-https://surfclips.tv
+Wilbur merch! https://surfing-tv.com/shop
+https://surfing-tv.com

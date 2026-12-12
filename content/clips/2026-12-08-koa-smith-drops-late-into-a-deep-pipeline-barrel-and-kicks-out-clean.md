@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 10
 visibility: "public"
-views: 3697
+views: 3772
 ---
 
 <div class="video-embed">
@@ -20,4 +20,4 @@ views: 3697
 Koa Smith takes a late drop at Pipeline in Hawaii, disappears deep inside the barrel, comes out standing and finishes with a kick-out over the back.
 Footage: PRO SURF MEDIA
 https://surfing-tv.com
-https://surfclips.tv
+https://surfing-tv.com

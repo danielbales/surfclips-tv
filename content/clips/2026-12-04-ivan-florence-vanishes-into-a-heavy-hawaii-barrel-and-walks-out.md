@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 11
 visibility: "public"
-views: 2320
+views: 2332
 ---
 
 <div class="video-embed">
@@ -20,5 +20,5 @@ views: 2320
 Ivan Florence drops in, disappears behind the spray and walks out standing on a heavy Hawaii wave.
 Clip from Surf Scrapbook (@surfscrapbook), FIRING Pipeline In November: https://youtu.be/TD25x6catZE
 Full story on the channel
-Wilbur merch! https://surfclips.tv/shop
-https://surfclips.tv
+Wilbur merch! https://surfing-tv.com/shop
+https://surfing-tv.com

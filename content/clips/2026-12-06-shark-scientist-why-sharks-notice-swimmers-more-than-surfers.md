@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 36
 visibility: "public"
-views: 1245
+views: 1246
 ---
 
 <div class="video-embed">
@@ -21,6 +21,6 @@ Shark scientist Dr. Chris Lowe of the CSULB Shark Lab on why the flutter sound o
 From our Between Sets interview. The full conversation drops soon on Surfing TV.
 Follow Surfing TV:
 YouTube: https://www.youtube.com/@Surfing_TV
-Instagram: https://www.instagram.com/surfclips.tv/
+Instagram: https://www.instagram.com/surfing-tv.com/
 TikTok: https://www.tiktok.com/@surfclipstv
-https://surfclips.tv
+https://surfing-tv.com

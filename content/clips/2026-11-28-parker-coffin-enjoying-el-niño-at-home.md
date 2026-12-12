@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 9
 visibility: "public"
-views: 8896
+views: 8899
 ---
 
 <div class="video-embed">
@@ -21,6 +21,7 @@ Parker Coffin, deep under the curtain and out, then a kick out to finish it.
 Footage: CI Surfboards, RAW SESSION: Bobby / Mikey / Parker
 https://www.youtube.com/watch?v=XkWCftLM_rE
 Ride window: 3:50.88-3:59.35
-Wilbur merch! https://surfclips.tv/shop
+Wilbur merch! https://surfing-tv.com/shop
 Support the channel by subscribing for videos from the next swell!
-https://surfclips.tv
+Thank you for supporting Surfing TV so we can continue to provide you with free content!
+https://surfing-tv.com

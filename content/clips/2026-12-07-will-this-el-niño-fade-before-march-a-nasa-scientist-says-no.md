@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 21
 visibility: "public"
-views: 988
+views: 991
 ---
 
 <div class="video-embed">
@@ -21,4 +21,4 @@ How long will this El Niño last? Dr. Josh Willis, a NASA oceanographer and clim
 Watch the full Between Sets interview: https://youtu.be/R8IlzqHVVQI
 Follow and subscribe to Surfing TV so you do not miss the next Between Sets.
 https://surfing-tv.com
-https://surfclips.tv
+https://surfing-tv.com

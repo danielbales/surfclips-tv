@@ -66,4 +66,4 @@ ASP, WCT and WQS marks are typographic stand-ins, not official logos. Hemmings a
 Narration: ElevenLabs ("Brandon")
 Ambience: Jarrod Stanley (CC0), Wikimedia Commons
 Sources differ on some details. The WSL did not take part in this video.
-https://surfclips.tv
+https://surfing-tv.com

@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 15
 visibility: "public"
-views: 1423
+views: 1424
 ---
 
 <div class="video-embed">
@@ -20,5 +20,5 @@ views: 1423
 Locked deep in a hollow Asian reef barrel before launching into the air on the exit.
 Clip from SURFING VISIONS (@SURFINGVISIONS), Asian Hiatus, a Tim Bonython short: https://youtu.be/AgrLUvFfIxs
 Full Top 10 on the channel
-Wilbur merch! https://surfclips.tv/shop
-https://surfclips.tv
+Wilbur merch! https://surfing-tv.com/shop
+https://surfing-tv.com

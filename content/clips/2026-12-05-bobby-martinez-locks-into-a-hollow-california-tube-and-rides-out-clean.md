@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 9
 visibility: "public"
-views: 2092
+views: 2097
 ---
 
 <div class="video-embed">
@@ -20,5 +20,5 @@ views: 2092
 Bobby Martinez locks into a hollow California tube and rides out clean.
 Clip from CI Surfboards (@cisurfboards), RAW SESSION: Bobby / Mikey / Parker: https://youtu.be/XkWCftLM_rE
 Full story on the channel
-Wilbur merch! https://surfclips.tv/shop
-https://surfclips.tv
+Wilbur merch! https://surfing-tv.com/shop
+https://surfing-tv.com

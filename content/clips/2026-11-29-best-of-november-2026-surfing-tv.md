@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "clip"
 duration: 205
 visibility: "public"
-views: 6955
+views: 6962
 ---
 
 <div class="video-embed">
@@ -18,7 +18,7 @@ views: 6955
 </div>
 
 The Best of November 2026: the top 3 rides from each of our four weekly Top 10s in one watch, from Mavericks, Tahiti, Fiji, Morocco, Mexico, Indonesia, South Africa, Hawaii, Australia and Asia. Real rides, no commentary.
-Wilbur merch! https://surfclips.tv/shop
+Wilbur merch! https://surfing-tv.com/shop
 This month's weekly Top 10s:
 November 4: https://youtu.be/YchXWng7yQw
 November 12: https://youtu.be/MGhf57eDKB4
@@ -35,4 +35,4 @@ November 25: https://youtu.be/AqfqLAHevrA
 2:34 Rides 9 to 10: Jordy Smith, South Africa + Ian Gentil, Hawaii | https://www.youtube.com/@JordySmith88 | https://www.youtube.com/@iangentil96
 2:48 Ride 11: Jai Glindeman, Fiji | https://www.youtube.com/@mallmic
 3:02 Ride 12: Asia | https://www.youtube.com/@SURFINGVISIONS
-https://surfclips.tv
+https://surfing-tv.com

@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 15
 visibility: "public"
-views: 6128
+views: 6130
 ---
 
 <div class="video-embed">
@@ -21,6 +21,7 @@ Unknown rider, deep in an Ericeira, Portugal tube.
 Footage: Ericeira Raw Surf, 100% OFF BARRELS (Black Friday Special "Sale")
 https://www.youtube.com/watch?v=CZyR-biq3Bs
 Ride window: 0:00.80-0:14.80
-Wilbur merch! https://surfclips.tv/shop
+Wilbur merch! https://surfing-tv.com/shop
 Support the channel by subscribing for videos from the next swell!
-https://surfclips.tv
+Thank you for supporting Surfing TV so we can continue to provide you with free content!
+https://surfing-tv.com
