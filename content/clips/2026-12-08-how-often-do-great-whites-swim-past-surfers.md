@@ -1,7 +1,7 @@
 ---
 title: "How Often Do Great Whites Swim Past Surfers?"
 date: 2026-12-08T04:08:54Z
-draft: false
+draft: true
 description: "Drone footage from the CSULB Shark Lab shows a white shark swimming right past a surfer who has no idea it is there, and then turning away. In this..."
 video_id: "9508bdFXOIY"
 thumbnail: "https://i.ytimg.com/vi/9508bdFXOIY/maxresdefault.jpg"
@@ -9,8 +9,8 @@ tags: ["Between Sets", "Surfing TV", "Chris Lowe", "Dr. Chris Lowe", "CSULB Shar
 type: "clips"
 clip_type: "clip"
 duration: 698
-visibility: "public"
-views: 1
+visibility: "private"
+views: 2
 ---
 
 <div class="video-embed">
