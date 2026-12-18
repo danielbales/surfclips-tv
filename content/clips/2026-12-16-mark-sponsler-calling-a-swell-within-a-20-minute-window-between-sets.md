@@ -1,7 +1,7 @@
 ---
 title: "Mark Sponsler: Calling a Swell Within a 20 Minute Window | Between Sets"
 date: 2026-12-16T18:00:05Z
-draft: false
+draft: true
 description: "Stormsurf founder Mark Sponsler on timing a swell's arrival to about a 20 minute window. Full Between Sets episode: members now, public for everyone..."
 video_id: "TZA8p6h9_tM"
 thumbnail: "https://i.ytimg.com/vi/TZA8p6h9_tM/maxresdefault.jpg"
@@ -9,7 +9,7 @@ tags: []
 type: "clips"
 clip_type: "short"
 duration: 12
-visibility: "public"
+visibility: "private"
 views: 51
 ---
 

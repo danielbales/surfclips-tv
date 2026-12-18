@@ -1,7 +1,7 @@
 ---
 title: "Mark Sponsler: First One Out on Solid 20 Foot Hawaiian Glass | Between Sets"
 date: 2026-12-15T22:05:09Z
-draft: false
+draft: true
 description: "Stormsurf founder Mark Sponsler on calling in a doctor's appointment to be first out on solid 20 foot Hawaiian glass with nobody around. Full Between..."
 video_id: "-m7mzmope_Q"
 thumbnail: "https://i.ytimg.com/vi/-m7mzmope_Q/maxresdefault.jpg"
@@ -9,8 +9,8 @@ tags: []
 type: "clips"
 clip_type: "short"
 duration: 12
-visibility: "public"
-views: 400
+visibility: "private"
+views: 402
 ---
 
 <div class="video-embed">
