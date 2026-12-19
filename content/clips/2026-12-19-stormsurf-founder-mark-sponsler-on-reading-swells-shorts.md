@@ -1,7 +1,7 @@
 ---
 title: "Stormsurf Founder Mark Sponsler on Reading Swells #shorts"
-date: 2026-12-19T00:49:28Z
-draft: true
+date: 2026-12-19T18:00:24Z
+draft: false
 description: "Mark Sponsler, founder of Stormsurf, breaks down what surfers look for when tracking big winter swells. Watch the full Between Sets interview on..."
 video_id: "UAw1s6Ra5UY"
 thumbnail: "https://i.ytimg.com/vi/UAw1s6Ra5UY/maxresdefault.jpg"
@@ -9,8 +9,8 @@ tags: ["wave pool", "how to surf", "teahupoo", "biggest wave ever surfed", "sea 
 type: "clips"
 clip_type: "short"
 duration: 12
-visibility: "private"
-views: 0
+visibility: "public"
+views: 5
 ---
 
 <div class="video-embed">

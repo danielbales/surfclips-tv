@@ -1,20 +1,20 @@
 ---
 title: "Full Uncut Interview: Dr. Chris Lowe (Members Only) | Between Sets"
-date: 2026-12-19T14:42:01Z
-draft: true
+date: 2026-12-19T14:43:46Z
+draft: false
 description: "Thank you for being a Surfing TV Channel Member. This is the full, uncut Between Sets interview with Dr. Chris Lowe, Professor of Marine Biology and..."
-video_id: "g6ZPYShdt1k"
-thumbnail: "https://i.ytimg.com/vi/g6ZPYShdt1k/maxresdefault.jpg"
+video_id: "byJeHBLX2Q8"
+thumbnail: "https://i.ytimg.com/vi/byJeHBLX2Q8/maxresdefault.jpg"
 tags: ["Dr Chris Lowe", "CSULB Shark Lab", "great white sharks", "white sharks California", "sharks and surfers", "Between Sets", "Surfing TV", "full uncut interview", "members only", "shark science"]
 type: "clips"
-clip_type: "short"
-duration: 0
-visibility: "private"
-views: 0
+clip_type: "clip"
+duration: 1567
+visibility: "public"
+views: 2
 ---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/g6ZPYShdt1k" title="Full Uncut Interview: Dr. Chris Lowe (Members Only) | Between Sets" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/byJeHBLX2Q8" title="Full Uncut Interview: Dr. Chris Lowe (Members Only) | Between Sets" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Thank you for being a Surfing TV Channel Member. This is the full, uncut Between Sets interview with Dr. Chris Lowe, Professor of Marine Biology and Director of the Shark Lab at California State University, Long Beach (CSULB).

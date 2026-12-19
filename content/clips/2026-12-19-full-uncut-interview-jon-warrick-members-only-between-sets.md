@@ -1,20 +1,20 @@
 ---
 title: "Full Uncut Interview: Jon Warrick (Members Only) | Between Sets"
-date: 2026-12-19T15:32:31Z
+date: 2026-12-19T16:10:10Z
 draft: true
 description: "Thank you for being a Surfing TV Channel Member. This is the full, uncut Between Sets interview with Jon Warrick, Research Geologist with the U.S...."
-video_id: "DIsu3LcWT7Q"
-thumbnail: "https://i.ytimg.com/vi/DIsu3LcWT7Q/maxresdefault.jpg"
+video_id: "3eqNThRPu2Y"
+thumbnail: "https://i.ytimg.com/vi/3eqNThRPu2Y/maxresdefault.jpg"
 tags: ["Jon Warrick", "USGS", "coastal geology", "beach sand", "Steamer Lane", "California beaches", "surf science", "Between Sets", "Surfing TV", "full uncut interview"]
 type: "clips"
-clip_type: "short"
-duration: 0
+clip_type: "clip"
+duration: 1798
 visibility: "private"
-views: 0
+views: 1
 ---
 
 <div class="video-embed">
-<iframe src="https://www.youtube.com/embed/DIsu3LcWT7Q" title="Full Uncut Interview: Jon Warrick (Members Only) | Between Sets" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube.com/embed/3eqNThRPu2Y" title="Full Uncut Interview: Jon Warrick (Members Only) | Between Sets" allowfullscreen loading="lazy"></iframe>
 </div>
 
 Thank you for being a Surfing TV Channel Member. This is the full, uncut Between Sets interview with Jon Warrick, Research Geologist with the U.S. Geological Survey (USGS) in Santa Cruz, California.
