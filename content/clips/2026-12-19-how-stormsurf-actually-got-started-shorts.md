@@ -1,0 +1,22 @@
+---
+title: "How Stormsurf Actually Got Started #shorts"
+date: 2026-12-19T01:26:58Z
+draft: true
+description: "Before Stormsurf became the go-to surf forecast site for surfers around the world, Mark Sponsler built it from scratch out of pure obsession with ocean..."
+video_id: "5QhuHEJ67O0"
+thumbnail: "https://i.ytimg.com/vi/5QhuHEJ67O0/maxresdefault.jpg"
+tags: ["wave pool", "how to surf", "teahupoo", "biggest wave ever surfed", "sea waves", "boogie boarding", "big waves in the ocean", "surfing videos", "pacific ocean waves", "surfing pov"]
+type: "clips"
+clip_type: "short"
+duration: 37
+visibility: "private"
+views: 0
+---
+
+<div class="video-embed">
+<iframe src="https://www.youtube.com/embed/5QhuHEJ67O0" title="How Stormsurf Actually Got Started #shorts" allowfullscreen loading="lazy"></iframe>
+</div>
+
+Before Stormsurf became the go-to surf forecast site for surfers around the world, Mark Sponsler built it from scratch out of pure obsession with ocean swell models.
+Watch the full Between Sets interview with Mark Sponsler on Surfing TV: https://youtu.be/bxRCyTk8AfE
+Visit https://surfing-tv.com for more from Surfing TV.

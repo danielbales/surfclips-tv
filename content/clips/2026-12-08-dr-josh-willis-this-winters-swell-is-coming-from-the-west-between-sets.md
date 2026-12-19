@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "clip"
 duration: 139
 visibility: "public"
-views: 1102
+views: 1105
 ---
 
 <div class="video-embed">
