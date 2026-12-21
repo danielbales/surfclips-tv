@@ -1,0 +1,23 @@
+---
+title: "Sam George: A Great White Charged Straight at Us on the Surface #shorts"
+date: 2026-12-21T23:05:32Z
+draft: true
+description: "Former SURFER Magazine editor Sam George describes a huge great white shark charging straight at them on the surface with a wave breaking off its nose...."
+video_id: "OwP5BS4nHvw"
+thumbnail: "https://i.ytimg.com/vi/OwP5BS4nHvw/maxresdefault.jpg"
+tags: ["Between Sets", "Sam George", "Surfer Magazine", "Surfing TV", "great white shark", "shark encounter", "shorts", "surfing"]
+type: "clips"
+clip_type: "short"
+duration: 13
+visibility: "private"
+views: 0
+---
+
+<div class="video-embed">
+<iframe src="https://www.youtube.com/embed/OwP5BS4nHvw" title="Sam George: A Great White Charged Straight at Us on the Surface #shorts" allowfullscreen loading="lazy"></iframe>
+</div>
+
+Former SURFER Magazine editor Sam George describes a huge great white shark charging straight at them on the surface with a wave breaking off its nose.
+Watch the full Between Sets episode: https://youtu.be/ihQqqQRCQ8c
+Members-Only 86-minute uncut interview: https://youtu.be/ZJiDHCpwXew
+More from Surfing TV: https://surfing-tv.com
