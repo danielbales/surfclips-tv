@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 13
 visibility: "private"
-views: 0
+views: 1
 ---
 
 <div class="video-embed">
@@ -20,4 +20,5 @@ views: 0
 Former SURFER Magazine editor Sam George describes a huge great white shark charging straight at them on the surface with a wave breaking off its nose.
 Watch the full Between Sets episode: https://youtu.be/ihQqqQRCQ8c
 Members-Only 86-minute uncut interview: https://youtu.be/ZJiDHCpwXew
+Become a Surfing TV Channel Member for full uncut Between Sets interviews and early access: https://www.youtube.com/@Surfing_TV/join
 More from Surfing TV: https://surfing-tv.com

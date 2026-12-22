@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 51
 visibility: "public"
-views: 86
+views: 110
 ---
 
 <div class="video-embed">
@@ -20,3 +20,4 @@ views: 86
 Even the founder of Stormsurf has been humbled by the ocean. Mark Sponsler shares the forecast failure that taught him the most on Between Sets.
 Watch the full Between Sets interview with Mark Sponsler on Surfing TV: https://youtu.be/bxRCyTk8AfE
 Visit https://surfing-tv.com for more from Surfing TV.
+Become a Surfing TV Channel Member for full uncut Between Sets interviews and early access: https://www.youtube.com/@Surfing_TV/join

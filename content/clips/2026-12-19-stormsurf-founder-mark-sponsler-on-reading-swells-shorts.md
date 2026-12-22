@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 12
 visibility: "public"
-views: 173
+views: 178
 ---
 
 <div class="video-embed">
@@ -19,5 +19,5 @@ views: 173
 
 Mark Sponsler, founder of Stormsurf, breaks down what surfers look for when tracking big winter swells.
 Watch the full Between Sets interview on Surfing TV: https://youtu.be/bxRCyTk8AfE
-Channel Members get the full uncut interview.
+Channel Members get the full uncut interview: https://www.youtube.com/@Surfing_TV/join
 More at https://surfing-tv.com

@@ -20,4 +20,5 @@ views: 0
 Sam George tells the story of the wave he calls the greatest of his life, starting with the moment it exploded from behind.
 Watch the full Between Sets episode: https://youtu.be/ihQqqQRCQ8c
 Members-Only 86-minute uncut interview: https://youtu.be/ZJiDHCpwXew
+Become a Surfing TV Channel Member for full uncut Between Sets interviews and early access: https://www.youtube.com/@Surfing_TV/join
 More from Surfing TV: https://surfing-tv.com

@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 12
 visibility: "public"
-views: 1892
+views: 1906
 ---
 
 <div class="video-embed">
@@ -20,3 +20,4 @@ views: 1892
 Nathan Florence drops into a Pipeline barrel and rides it all the way through, seen from his own board cam. Hawaii.
 Footage: Nathan Florence, "PIPELINE BIGGEST SET OF THE DAY AND THIS HAPPENS!", https://youtu.be/tY3BFsGJ-5w
 https://surfing-tv.com
+Become a Surfing TV Channel Member for full uncut Between Sets interviews and early access: https://www.youtube.com/@Surfing_TV/join

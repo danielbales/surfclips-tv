@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "clip"
 duration: 1311
 visibility: "public"
-views: 77
+views: 153
 ---
 
 <div class="video-embed">
@@ -30,5 +30,6 @@ Chapters:
 16:45 What was lost when surf media moved from print to the internet?
 19:08 Making movies with Stacy Peralta
 21:28 Final thoughts
-Channel Members can watch the full uncut interview with Sam George. Join here on YouTube to unlock it.
+Channel Members can watch the full uncut interview with Sam George. Join here on YouTube to unlock it: https://www.youtube.com/@Surfing_TV/join
+Photo & video credits: Sam George, Kai Lenny, Tucker Wooding
 More from Surfing TV: https://surfing-tv.com

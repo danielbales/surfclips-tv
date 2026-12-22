@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "clip"
 duration: 725
 visibility: "public"
-views: 624
+views: 626
 ---
 
 <div class="video-embed">
@@ -42,3 +42,4 @@ Buoy data: NOAA National Data Buoy Center
 Earth imagery: Google Earth Pro
 https://surfing-tv.com
 Follow Surfing TV for the next interview.
+Become a Surfing TV Channel Member for full uncut Between Sets interviews and early access: https://www.youtube.com/@Surfing_TV/join

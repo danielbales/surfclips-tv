@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "clip"
 duration: 691
 visibility: "public"
-views: 460
+views: 461
 ---
 
 <div class="video-embed">
@@ -37,3 +37,4 @@ Drone footage: CSULB Shark Lab
 Fish taco photos: T.Tseng (CC BY 2.0) and Sarah Stierch (CC BY 4.0), via Wikimedia Commons.
 https://surfing-tv.com
 Follow Surfing TV for the next interview.
+Become a Surfing TV Channel Member for full uncut Between Sets interviews and early access: https://www.youtube.com/@Surfing_TV/join

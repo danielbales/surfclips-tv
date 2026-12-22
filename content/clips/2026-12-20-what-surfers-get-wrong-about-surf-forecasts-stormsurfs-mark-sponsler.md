@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "clip"
 duration: 147
 visibility: "public"
-views: 200
+views: 216
 ---
 
 <div class="video-embed">
@@ -20,5 +20,5 @@ views: 200
 Stormsurf founder Mark Sponsler breaks down what surfers get wrong when reading surf forecasts, why 10-day storm models are mostly a computer fantasy, and how to read buoys and spot local swell shadows on your own.
 Watch the full episode: https://youtu.be/bxRCyTk8AfE
 Watch the full uncut interview (Members Only): https://youtu.be/SVxQgV5rssQ
-Join as a Channel Member to get the full uncut Between Sets interview.
+Join as a Channel Member to get the full uncut Between Sets interview: https://www.youtube.com/@Surfing_TV/join
 More surf interviews and sessions: https://surfing-tv.com

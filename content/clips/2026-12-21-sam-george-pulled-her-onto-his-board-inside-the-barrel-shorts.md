@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 28
 visibility: "public"
-views: 5
+views: 30
 ---
 
 <div class="video-embed">
@@ -20,4 +20,5 @@ views: 5
 Sam George tells the story of the Rincon ride where an older woman on a bodyboard dropped in on him, he pulled her up onto his board, and they got a barrel in the cove together.
 Watch the full Between Sets episode: https://youtu.be/ihQqqQRCQ8c
 Members-Only 86-minute uncut interview: https://youtu.be/ZJiDHCpwXew
+Become a Surfing TV Channel Member for full uncut Between Sets interviews and early access: https://www.youtube.com/@Surfing_TV/join
 More from Surfing TV: https://surfing-tv.com

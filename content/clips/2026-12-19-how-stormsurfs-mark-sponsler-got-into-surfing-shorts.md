@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "short"
 duration: 52
 visibility: "public"
-views: 96
+views: 97
 ---
 
 <div class="video-embed">
@@ -19,5 +19,5 @@ views: 96
 
 Before building Stormsurf, Mark Sponsler fell in love with surfing and reading ocean swells from scratch.
 Watch the full Between Sets interview on Surfing TV: https://youtu.be/bxRCyTk8AfE
-Channel Members get the full uncut interview.
+Channel Members get the full uncut interview: https://www.youtube.com/@Surfing_TV/join
 More at https://surfing-tv.com

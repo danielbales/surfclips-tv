@@ -20,3 +20,4 @@ views: 106
 Before Stormsurf became the go-to surf forecast site for surfers around the world, Mark Sponsler built it from scratch out of pure obsession with ocean swell models.
 Watch the full Between Sets interview with Mark Sponsler on Surfing TV: https://youtu.be/bxRCyTk8AfE
 Visit https://surfing-tv.com for more from Surfing TV.
+Become a Surfing TV Channel Member for full uncut Between Sets interviews and early access: https://www.youtube.com/@Surfing_TV/join

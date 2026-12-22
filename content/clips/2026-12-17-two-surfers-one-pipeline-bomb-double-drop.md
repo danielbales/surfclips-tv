@@ -20,3 +20,4 @@ views: 2173
 Two surfers drop into the same Pipeline wave together.
 Footage: Nathan Florence, "PIPELINE BIGGEST SET OF THE DAY AND THIS HAPPENS!" https://youtu.be/tY3BFsGJ-5w
 https://surfing-tv.com
+Become a Surfing TV Channel Member for full uncut Between Sets interviews and early access: https://www.youtube.com/@Surfing_TV/join
