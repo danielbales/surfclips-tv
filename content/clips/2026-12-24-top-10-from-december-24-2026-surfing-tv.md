@@ -1,7 +1,7 @@
 ---
 title: "TOP 10 from December 24, 2026 - Surfing TV"
-date: 2026-12-24T02:00:07Z
-draft: true
+date: 2026-12-24T14:00:27Z
+draft: false
 description: "Watch TOP 10 from December 24, 2026 - Surfing TV on Surf Clips TV."
 video_id: "S170T1_dPi0"
 thumbnail: "https://i.ytimg.com/vi/S170T1_dPi0/maxresdefault.jpg"
@@ -9,8 +9,8 @@ tags: ["Black's Beach", "California", "Conner Coffin", "Cruz Dinofa", "Damien Ho
 type: "clips"
 clip_type: "top10"
 duration: 188
-visibility: "private"
-views: 2
+visibility: "public"
+views: 3380
 ---
 
 <div class="video-embed">
