@@ -1,7 +1,7 @@
 ---
 title: "Best of 2026 | Surfing TV"
-date: 2026-12-28T03:11:46Z
-draft: true
+date: 2026-12-28T14:00:08Z
+draft: false
 description: "The Best of 2026: the 10 best barrels of the year from our weekly Top 10s, from Felix Bourgoin and Eimeo Czermak at Teahupo'o and Luca Padua at..."
 video_id: "umWP92cawqA"
 thumbnail: "https://i.ytimg.com/vi/umWP92cawqA/maxresdefault.jpg"
@@ -9,8 +9,8 @@ tags: ["Barron Mamiya", "Best of 2026", "Charlie Quivront", "Eimeo Czermak", "Fe
 type: "clips"
 clip_type: "clip"
 duration: 221
-visibility: "private"
-views: 0
+visibility: "public"
+views: 82
 ---
 
 <div class="video-embed">
