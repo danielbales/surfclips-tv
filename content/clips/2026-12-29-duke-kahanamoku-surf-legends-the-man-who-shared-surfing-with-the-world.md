@@ -35,3 +35,4 @@ On a stormy Sunday in June 1925, a fishing yacht rolled over in the surf off Cor
 Ambience: "Waves Crashing on Rock Beach", YouTube Audio Library
 Maps, the koa board and the lifeguard tower are illustrations.
 https://surfing-tv.com
+Become a Surfing TV Channel Member for full uncut Between Sets interviews and early access: https://www.youtube.com/@Surfing_TV/join
