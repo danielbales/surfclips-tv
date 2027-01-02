@@ -10,7 +10,7 @@ type: "clips"
 clip_type: "top10"
 duration: 188
 visibility: "public"
-views: 11140
+views: 11150
 ---
 
 <div class="video-embed">
